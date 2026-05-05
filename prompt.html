@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prompt</title>
+</head>
+<body>
+    <script>
+        var marks=prompt("enter your marks");
+        marks=Number(marks);
+
+        if (marks<=90){
+            grade="A"
+        }
+        else if(marks>=75){
+            grade='B'
+        }
+        else if(marks>=50){
+            grade="C"
+        }
+        else{
+            grade='Fail'
+        }
+        alert("marks:" + marks + "\ngrade:" +grade)
+
+
+    </script>
+</body>
+</html>

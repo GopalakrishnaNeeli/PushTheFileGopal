@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <input id="first_val"type="number"placeholder="enter first number"><br/>
+   <input id="second_val"type="number"placeholder="enter second number"><br/>
+   
+   <button id="add">+</button>
+   <button id="sub">-</button>
+   <button id="mul">*</button>
+   <button id="div">/</button>
+
+   <script>
+    $('#add').click(function(){
+        var first_val=parselnt(
+            $('#first_val').val()
+        )
+
+        var second_val=parselnt(
+            $('#second_val').val()
+        )
+        
+        var addition=first_val+second_val
+        alert(addition)
+    })
+   </script>
+
+    
+</body>
+</html>

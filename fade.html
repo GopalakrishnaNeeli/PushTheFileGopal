@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fade</title>
+    <script src="jquery.js"></script>
+</head>
+<body>
+    <p> Ram Charan is a prominent Indian actor, producer, and entrepreneur,widely recognized for his work in Telugu cinema and his global influence.</p>
+    <button id="one">Fade In</button>
+    <button id="two">Fade Out</button>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            background-color: red;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        p {
+            background-color: violet;
+            color: blue;
+            font-style: italic;
+            padding: 10px;
+            margin: 10px;
+            width: 400px;
+            position: relative; 
+        }
+    </style>
+    <script>
+        $('#one').click(function(){
+                $('p').fadeIn(1000);
+            });
+
+            $('#two').click(function(){
+                $('p').fadeOut(1000);
+            });
+    </script>
+    
+
+</body>
+</html>

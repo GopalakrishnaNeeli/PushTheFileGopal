@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>method chaining</title>
+    <script src="jquery.js"></script>
+</head>
+<body>
+
+<p>
+Sai Pallavi Senthamarai Kannan is an Indian actress, dancer, and trained doctor...
+</p>
+
+<style>
+p {
+    background-color: violet;
+    color: blue;
+    font-style: italic;
+    position: relative;   
+}
+</style>
+
+<script>
+$(document).ready(function(){
+
+    $('p').mouseover(function(){
+        $('p')
+            .slideUp(1000)
+            .delay(1000)
+            .slideDown(1000)
+            .delay(1000)
+            .animate({left: "100px"}, 1000)   
+            .delay(1000)
+            .animate({left: "0px"}, 1000)     
+            .delay(1000)
+            .fadeOut(1000)
+            .delay(1000)
+            .fadeIn(1000)
+    })
+
+})
+</script>
+
+</body>
+</html>

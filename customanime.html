@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>custom anime</title>
+    <script src="jquery.js"></script>
+</head>
+<body>
+
+<div></div>
+
+<script>
+
+    $('div').mouseover(function(){
+        $('div').animate({'left':'100px'},2000).delay(2000).animate({'top':'100px'},2000).delay(2000).animate({'left':'0px'},2000).delay(2000).animate({'top':'0px'},2000).delay(2000).hide(2000).show(2000)
+    })
+
+</script>
+
+<style>
+div{
+    position:absolute;
+    background-color:blueviolet;
+    width:100px;
+    height:200px;
+}
+</style>
+
+</body>
+</html>

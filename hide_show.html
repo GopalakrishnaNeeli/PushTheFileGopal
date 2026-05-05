@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hide show</title>
+    <script src="jquery.js"></script>
+</head>
+<body>
+    <p>
+        Ram Charan is a prominent Indian actor, producer, and entrepreneur,
+        widely recognized for his work in Telugu cinema and his global influence.
+    </p>
+    <button class="one">Hide</button>
+    <button class="two">Show</button>
+    <button class="three">Toggle</button>
+
+    <script>
+
+            $('.one').click(function(){
+                $('p').hide(1000)
+            })
+
+            $('.two').click(function(){
+                $('p').show(1000)
+            })
+
+            $('.three').click(function(){
+                $('p').toggle(1000)
+            })
+
+    </script>
+        <style>
+            button {
+                background-color: red;
+                color:white;
+
+            }
+            p{
+                background-color:violet;
+                color:blue;
+                font:italic;
+                padding:1opx;
+                margin:10px;
+            }
+        </style>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jQuery Animations</title>
+<script src="jQuery.js"></script>
+<style>
+    button{
+        background-color:red;
+        color:white;
+        margin:5px;
+        padding:5px 10px;
+        border:none;
+        cursor:pointer;
+    }
+
+    p{     
+        color:blue;
+        background-color:white;
+        font-style:italic;
+        padding:10px 15px;
+        position: relative;
+    }
+
+    img{
+        display:none;
+        width:500px;
+        margin-top:100px;
+    }
+
+    .highlight{
+        color:yellow;
+        background-color:black;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<img class="gopal" src="gopal.jpg" alt="Gopal Image">
+
+
+<button class="one">slideUp</button>
+<button class="two">slideDown</button>
+<button class="three">slideToggle</button>
+<button class="four">hide</button>
+<button class="five">show</button>
+<button class="six">toggle</button>
+<button class="seven">animate right</button>
+<button class="eight">animate left</button>
+<button class="nine">fadeIn</button>
+<button class="ten">fadeOut</button>
+<button class="eleven">fadeToggle</button>
+<button class="twelve">sequence animate</button>
+<button class="thirteen">custom animate</button>
+<button class="fourteen">Image toggle</button>
+<button class="fifteen">Change CSS</button>
+<button class="sixteen">Change Text</button>
+<button class="seventeen">Append Text</button>
+<button class="eighteen">Prepend Text</button>
+<button class="nineteen">Clone Paragraph</button>
+<button class="twenty">Toggle Class</button>
+<button class="twentyone">Stop Animation</button>
+<button class="twentytwo">Fade To 50%</button>
+
+<p>My name is Neeli Gopalakrishna from Ongole Andhra Pradesh</p>
+
+<script>
+    
+    $(".one").click(()=>$("p").slideUp(2000));
+    $(".two").click(()=>$("p").slideDown(2000));
+    $(".three").click(()=>$("p").slideToggle(2000));
+    $(".four").click(()=>$("p").hide(2000));
+    $(".five").click(()=>$("p").show(2000));
+    $(".six").click(()=>$("p").toggle(2000));
+    $(".seven").click(()=>$("p").animate({left:"200px"},2000));
+    $(".eight").click(()=>$("p").animate({left:"0px"},2000));
+    $(".nine").click(()=>$("p").fadeIn(2000));
+    $(".ten").click(()=>$("p").fadeOut(2000));
+    $(".eleven").click(()=>$("p").fadeToggle(2000));
+    $(".twelve").click(()=>{
+        $("p").slideUp(1000).delay(1000).slideDown(1000).delay(1000)
+            .animate({left:"100px"},1000).delay(1000)
+            .animate({left:"0px"},1000).delay(1000)
+            .fadeOut(1000).delay(1000).fadeIn(1000);
+    });
+    $(".thirteen").click(()=>{
+        $("p").animate({left:'100px'},2000).delay(2000)
+            .animate({top:'100px'},2000).delay(2000)
+            .animate({left:'0px'},2000).delay(2000)
+            .animate({top:'0px'},2000).delay(2000)
+            .hide(2000).show(2000);
+    });
+    $(".fourteen").click(()=>$(".gopal").fadeToggle(1000));
+
+
+    $(".fifteen").click(()=> $("p").css({color:'red', background:'yellow', fontWeight:'bold'}));
+    $(".sixteen").click(()=> $("p").text("Text changed with jQuery!"));
+    $(".seventeen").click(()=> $("p").append(" [Appended text]"));
+    $(".eighteen").click(()=> $("p").prepend("[Prepended text] "));
+    $(".nineteen").click(()=> $("p").clone().appendTo('body'));
+    $(".twenty").click(()=> $("p").toggleClass("highlight"));
+    $(".twentyone").click(()=> $("p").stop());
+    $(".twentytwo").click(()=> $("p").fadeTo(2000, 0.5));
+</script>
+
+</body>
+</html>

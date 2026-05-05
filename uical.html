@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cal</title>
+    <script src="jQuery.js"></script>
+</head>
+<body>
+    <input type="number"placeholder="enter first number"/>
+    <br/>
+    <input type="number"placeholder="enter second number"/>
+    <br/>
+    <button id="add">+</button>
+    <button id="sub">-</button>
+    <button id="mult">*</button>
+    <button id="div">/</button>
+    <button id="percentage">%</button>
+    <button id="clear">c</button>
+
+<style>
+    button{
+        color:blueviolet
+    }
+</style>
+<script>
+    $('add').click(function(){
+        var first_val=parseInt($('#first_val').val())
+        var second_val=parseInt($('#second_val').val())
+        var addition = first_val+second_val
+        alert(addition)
+    })
+
+
+
+
+</script>
+    
+</body>
+</html>

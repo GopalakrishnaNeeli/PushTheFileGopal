@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buttons</title>
+    <script src="jQuery.js"></script>
+</head>
+<body>
+    <p>my name is Neeli Gopalakrishna</p>
+    <style>
+        body{font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        button{
+            background-color:gold;
+            color: rgb(139, 7, 7);
+            padding: 8px 15px;
+            border:purple;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        p{
+            color:rgb(31, 179, 9);
+            background-color: rgb(238, 220, 130);
+            font-style: italic;
+            padding: 10px;
+            margin: 10px;
+            width: 400px;
+            position: relative;
+
+        }
+    </style>
+    <button id="one">slide up</button></button>
+    <button id="two">slide dowm</button></button>
+    <button id="three">slide toggle</button></button>
+    <button id="four">hide</button></button>
+    <button id="five">show</button></button>
+    <button id="six">toggle</button></button>
+    <button id="seven">fade in</button></button>
+    <button id="eight">fade out</button></button>
+    <button id="nine">move right</button></button>
+    <button id="ten">move left</buttonid></button>
+    <script>
+        $('#one').click(function(){
+            $('p').slideUP(1000)
+        })
+
+          $('#two').click(function(){
+            $('p').slideDown(1000)
+        })
+
+          $('#three').click(function(){
+            $('p').slideToggle(1000)
+        })
+
+          $('#four').click(function(){
+            $('p').hide(1000)
+        })
+
+          $('#five').click(function(){
+            $('p').show(1000)
+        })
+
+          $('#six').click(function(){
+            $('p').toggle(1000)
+        })
+
+          $('#seven').click(function(){
+            $('p').fadeIn(1000)
+        })
+
+          $('#eight').click(function(){
+            $('p').fadeOut(1000)
+        })
+
+           $('#nine').click(function(){
+                $('p').animate({ left: '250px' }, 2000)
+        })
+
+            $('#ten').click(function(){
+                $('p').animate({ left: '0px' }, 2000)
+        })
+
+    </script>
+</body>
+</html>

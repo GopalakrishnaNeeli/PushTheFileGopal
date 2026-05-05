@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button</title>
+
+    <!-- jQuery CDN (recommended) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        button{
+            background-color:red;
+            color:white;
+            margin:5px;
+        }
+
+        p{
+            color:blue;
+            background-color:white;
+            font-style:italic;
+            padding:10px 15px;
+            position: relative;
+        }
+
+        img{
+            display:none;
+            margin-top:10px;
+            width:200px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="one">slideup</button>
+    <button class="two">slidedown</button>
+    <button class="three">slidetoggle</button>
+    <button class="four">hide</button>
+    <button class="five">show</button>
+    <button class="six">toggle</button>
+    <button class="seven">animate right</button>
+    <button class="eight">animate left</button>
+    <button class="nine">fadein</button>
+    <button class="ten">fadeout</button>
+    <button class="eleven">fadetoggle</button>
+    <button class="twelve">animate</button>
+    <button class="thirteen">customanime</button>
+    <button class="fourteen">Image</button>
+
+    <p>My name is Neeli Gopalakrishna from Ongole Andhra Pradesh</p>
+
+    <!-- Hidden Image -->
+    <img class="myimage" src="https://via.placeholder.com/200" alt="Sample Image">
+
+    <script>
+
+        $(".one").click(function(){
+            $("p").slideUp(2000);
+        });
+
+        $(".two").click(function(){
+            $("p").slideDown(2000);
+        });
+
+        $(".three").click(function(){
+            $("p").slideToggle(2000);
+        });
+
+        $(".four").click(function(){
+            $("p").hide(2000);
+        });
+
+        $(".five").click(function(){
+            $("p").show(2000);
+        });
+
+        $(".six").click(function(){
+            $("p").toggle(2000);
+        });
+
+        $(".seven").click(function(){
+            $("p").animate({left:"200px"},2000);
+        });
+
+        $(".eight").click(function(){
+            $("p").animate({left:"0px"},2000);
+        });
+
+        $(".nine").click(function(){
+            $("p").fadeIn(2000);
+        });
+
+        $(".ten").click(function(){
+            $("p").fadeOut(2000);
+        });
+
+        $(".eleven").click(function(){
+            $("p").fadeToggle(2000);
+        });
+
+        $(".twelve").click(function(){
+            $("p")
+                .slideUp(1000)
+                .delay(1000)
+                .slideDown(1000)
+                .delay(1000)
+                .animate({left: "100px"}, 1000)
+                .delay(1000)
+                .animate({left: "0px"}, 1000)
+                .delay(1000)
+                .fadeOut(1000)
+                .delay(1000)
+                .fadeIn(1000);
+        });
+
+        $(".thirteen").click(function(){
+            $("p")
+                .animate({left:'100px'},2000)
+                .delay(1000)
+                .animate({top:'100px'},2000)
+                .delay(1000)
+                .animate({left:'0px'},2000)
+                .delay(1000)
+                .animate({top:'0px'},2000)
+                .delay(1000)
+                .hide(2000)
+                .show(2000);
+        });
+
+        // 🔥 Image Button
+        $(".fourteen").click(function(){
+            $(".gopal.jpg").fadeToggle(1000);
+        });
+
+    </script>
+
+</body>
+</html>
